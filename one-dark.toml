@@ -1,0 +1,26 @@
+# Colors (One Dark)
+
+[colors.primary]
+background = '#000000'
+# foreground = '#abb2bf'
+foreground = '#ffffff'
+
+[colors.normal]
+black   = '#111316'
+blue    = '#00a8ff'
+cyan    = '#00c1d5'
+green   = '#66db1a'
+magenta = '#e066ff'
+red     = '#ff536d'
+white   = '#adb8cb'
+yellow  = '#eabc5a'
+
+[colors.bright]
+black   = '#5c6370'
+blue    = '#61afef'
+cyan    = '#56b6c2'
+green   = '#98c379'
+magenta = '#c678dd'
+red     = '#e06c75'
+white   = '#ffffff'
+yellow  = '#d19a66'

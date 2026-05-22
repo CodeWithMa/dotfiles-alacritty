@@ -1,0 +1,21 @@
+
+[font]
+size = 14.0
+
+[font.bold]
+style = "Bold"
+
+[font.bold_italic]
+style = "Bold Italic"
+
+[font.italic]
+style = "Italic"
+
+[font.normal]
+family = "JetBrains Mono Nerd Font"
+style = "Regular"
+
+[general]
+import = [
+        "~/.config/alacritty/one-dark.toml"
+]
